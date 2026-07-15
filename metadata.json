@@ -1,0 +1,8 @@
+{
+  "name": "Só Quero Pijamas - Fábrica de Conteúdo",
+  "description": "Sistema automatizado para extração de PDF, geração de imagens com IA e postagens automáticas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

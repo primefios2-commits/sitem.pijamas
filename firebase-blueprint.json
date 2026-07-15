@@ -1,0 +1,58 @@
+{
+  "auth": {
+    "enabled": true,
+    "providers": ["google.com"]
+  },
+  "firestore": {
+    "rules": {
+      "security_model": "user_isolated"
+    },
+    "collections": [
+      {
+        "name": "settings",
+        "description": "User specific settings and API keys",
+        "schema": {
+          "openaiApiKey": "string?",
+          "geminiApiKey": "string?",
+          "fluxApiKey": "string?",
+          "ideogramApiKey": "string?",
+          "metaApiToken": "string?",
+          "bufferApiKey": "string?",
+          "defaultPrompt": "string?"
+        }
+      },
+      {
+        "name": "posts",
+        "description": "Generated and approved posts",
+        "schema": {
+          "image": "string",
+          "type": "string",
+          "date": "string",
+          "caption": "string",
+          "status": "string",
+          "createdAt": "timestamp"
+        }
+      },
+      {
+        "name": "products",
+        "description": "Imported products from catalog",
+        "schema": {
+          "name": "string",
+          "imageUrl": "string",
+          "price": "number?",
+          "description": "string?",
+          "createdAt": "timestamp"
+        }
+      },
+      {
+        "name": "catalogs",
+        "description": "Imported catalogs",
+        "schema": {
+          "name": "string",
+          "uploadDate": "timestamp",
+          "itemCount": "number"
+        }
+      }
+    ]
+  }
+}
